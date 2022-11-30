@@ -1,2 +1,4 @@
 Initiation Document
-![](https://drive.google.com/file/d/1CUcYG22GW-OeYeA-dy47CB_mraftcFjW/view?usp=share_link)
+![](https://github.com/nivk99/Neve-Golan/blob/main/image/Initiation%20Document_1.jpg)
+
+![](https://github.com/nivk99/Neve-Golan/blob/main/image/Initiation%20Document_2.jpg)
